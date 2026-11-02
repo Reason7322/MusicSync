@@ -1,3 +1,4 @@
+
 > ### This application is 100% vibe coded by OpenAI Codex and my locally running Qwen model. Use it at your own discretion.
 
 
@@ -9,7 +10,7 @@ It provides synchronization previews, ReplayGain processing, filename compatibil
 
 **Latest release: [MusicSync v0.2.0](https://github.com/Reason7322/MusicSync/releases/tag/v0.2.0)**
 
-<img width="2560" height="1376" alt="MusicSync running on Linux" src="https://github.com/user-attachments/assets/7bd8b67a-4e3c-4c05-a729-57e02237d37e" />
+<img width="2560" height="1440" alt="2026-11-02-205723_hyprshot" src="https://github.com/user-attachments/assets/d56e2bb4-a385-459b-9094-bab7962439c8" />
 
 
 ## Features
