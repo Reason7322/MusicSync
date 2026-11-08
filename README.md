@@ -99,17 +99,15 @@ Install with DNF:
 sudo dnf install ~/Downloads/musicsync-0.2.0-1.fc44.x86_64.rpm
 ```
 
-**Fedora 45 — download from the repository:**
+**Fedora 45 — download from the v0.2.0 release:**
 
-[musicsync-0.2.0-1.fc45.x86_64.rpm](https://raw.githubusercontent.com/Reason7322/MusicSync/main/release-artifacts/0.2.0/musicsync-0.2.0-1.fc45.x86_64.rpm)
+[musicsync-0.2.0-1.fc45.x86_64.rpm](https://github.com/Reason7322/MusicSync/releases/download/v0.2.0/musicsync-0.2.0-1.fc45.x86_64.rpm)
 
 Install with DNF:
 
 ```zsh
 sudo dnf install ~/Downloads/musicsync-0.2.0-1.fc45.x86_64.rpm
 ```
-
-**Note:** The Fedora 45 RPM is committed to the repository, but is not currently attached as an asset to the v0.2.0 GitHub Release. Its download link above points to the committed package.
 
 Launch MusicSync from your application menu or run:
 
