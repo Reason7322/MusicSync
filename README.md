@@ -54,7 +54,7 @@ Prebuilt packages are available from the [GitHub Releases page](https://github.c
 
 ### Option 1: Linux AppImage
 
-**Recommended for Linux distributions other than Fedora 44.**
+**Recommended for Linux distributions other than Fedora 44 or Fedora 45.**
 
 Download:
 
@@ -85,28 +85,39 @@ See the [Kvantum integration report](docs/kvantum-appimage-v013-report.md) for b
 
 **Note:** KDE Connect and working SSHFS/FUSE support are still required for phone synchronization. These are external system integrations, not bundled AppImage dependencies.
 
-### Option 2: Native Fedora 44 RPM
+### Option 2: Native Fedora 44 and Fedora 45 RPMs
 
-For Fedora 44 users, MusicSync is available as a native RPM package.
+MusicSync 0.2.0 has separate native RPM builds for **Fedora 44 x86_64** and **Fedora 45 x86_64**. Choose the package matching your Fedora version: the Fedora 44 package installs for Python 3.14, while the Fedora 45 package installs for Python 3.15.
 
-Download:
+**Fedora 44 — download from the v0.2.0 release:**
 
 [musicsync-0.2.0-1.fc44.x86_64.rpm](https://github.com/Reason7322/MusicSync/releases/download/v0.2.0/musicsync-0.2.0-1.fc44.x86_64.rpm)
 
-Install it with DNF:
+Install with DNF:
 
-```bash
-cd ~/Downloads
-sudo dnf install ./musicsync-0.2.0-1.fc44.x86_64.rpm
+```zsh
+sudo dnf install ~/Downloads/musicsync-0.2.0-1.fc44.x86_64.rpm
 ```
+
+**Fedora 45 — download from the repository:**
+
+[musicsync-0.2.0-1.fc45.x86_64.rpm](https://raw.githubusercontent.com/Reason7322/MusicSync/main/release-artifacts/0.2.0/musicsync-0.2.0-1.fc45.x86_64.rpm)
+
+Install with DNF:
+
+```zsh
+sudo dnf install ~/Downloads/musicsync-0.2.0-1.fc45.x86_64.rpm
+```
+
+**Note:** The Fedora 45 RPM is committed to the repository, but is not currently attached as an asset to the v0.2.0 GitHub Release. Its download link above points to the committed package.
 
 Launch MusicSync from your application menu or run:
 
-```bash
+```zsh
 musicsync
 ```
 
-The RPM uses Fedora's system Python and libraries instead of bundling them.
+Both RPMs use Fedora's system Python and libraries instead of bundling them.
 
 #### RPM runtime dependencies
 
@@ -120,7 +131,7 @@ The RPM uses Fedora's system Python and libraries instead of bundling them.
 
 DNF automatically resolves these dependencies from enabled repositories.
 
-The native RPM is specifically built for **Fedora 44 x86_64**. It is not a universal RPM intended for every RPM-based distribution.
+These native RPMs are built specifically for **Fedora 44 x86_64** and **Fedora 45 x86_64**, respectively. They are not universal RPMs for all RPM-based distributions.
 
 ### Package verification
 
@@ -131,9 +142,14 @@ Published v0.2.0 SHA-256 checksums:
 3800b283bd287d09093176fb924e22a3314a1eb1ba7ada2161346faef41a9180
 ```
 
-**Fedora RPM**
+**Fedora 44 RPM — `musicsync-0.2.0-1.fc44.x86_64.rpm`**
 ```text
 5ac38a90ffb670cd477193a5a055c72e3d65be4bab4849710f4292501042ef7e
+```
+
+**Fedora 45 RPM — `musicsync-0.2.0-1.fc45.x86_64.rpm`**
+```text
+31aa1100d759bf592fb2aaa91303b65ef110fee5da0aa5ccaa7f48435f6033e8
 ```
 
 You can verify a downloaded file using:
